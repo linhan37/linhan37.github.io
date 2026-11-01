@@ -41,7 +41,7 @@ async function initDashboard() {
 
     try {
         // 加载数据
-        const response = await fetch('./dashboard_data.json?v=20261026155346');
+        const response = await fetch('./dashboard_data.json?v=20261101153124');
         if (!response.ok) {
             throw new Error('Failed to load dashboard data');
         }
@@ -186,7 +186,7 @@ function updateRepoIdentity() {
     const titleEl = document.getElementById('repo-title');
     if (titleEl && repoMeta) {
         // 陛下 2026-09-18 口径：看板标题保持默认仓名不变——不随仓选择/汇总视图切换
-        titleEl.textContent = 'Ascend for PyTorch 社区运营看板';
+        titleEl.textContent = 'Ascend for PyTorch 社区运营平台';
     }
 
     const logoEl = document.getElementById('repo-logo');
