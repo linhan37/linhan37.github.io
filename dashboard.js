@@ -41,7 +41,7 @@ async function initDashboard() {
 
     try {
         // 加载数据
-        const response = await fetch('./dashboard_data.json?v=20261101153124');
+        const response = await fetch('./dashboard_data.json?v=20261117153003');
         if (!response.ok) {
             throw new Error('Failed to load dashboard data');
         }
